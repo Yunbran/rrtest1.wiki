@@ -19,7 +19,7 @@ Features:
 * Upload your music and tag them!
 * Vote for songs! The more upvotes you receive the more airtime you are granted! 
 * The names of the artists are anonymized until rated. This ensures a fair meritocracy!
-* Every vote compensates the user by giving them additional features such as cataloging their favorites!
+* Every vote compensates the user by giving them additional features such as saving their favorites!
 
 
 Go to the link below to see RadioRise in action! 
