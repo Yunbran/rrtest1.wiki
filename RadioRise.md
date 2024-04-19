@@ -75,8 +75,9 @@ Songs and User profiles were separated by a visible icon allowing ease of use.
 
 The glamour of RadioRise is reducing the total number of clicks to access any aspect of the site for the most seamless experience possible. Any click from search moves the user directly to the content being sought.
 
-# Station Wheel
+# Demonstration
 
-[Check it out in Action here!](https://www.youtube.com/watch?v=N3RSfKDRl7U) (Older Build)
-[User Page Demo](https://www.youtube.com/watch?v=i0FIHvfk_HY) (Newer Build)
-[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s) (Newest Salvageable Build)
+[User Page Demo](https://www.youtube.com/watch?v=i0FIHvfk_HY) (Older Build)
+
+
+[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s) (Newer Build)
