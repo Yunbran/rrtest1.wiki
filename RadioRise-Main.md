@@ -1,11 +1,11 @@
 # The Ultimate Music Democracy
 
-RadioRise is a MEAN stack webapp hosted on Microsoft Azure.
+RadioRise is a MEAN stack web app formerly hosted on Microsoft Azure.
 
-MongoDB
-Express
-Angular
-Node
+**MongoDB**
+**Express**
+**Angular**
+**Node**
 
 A lovely personal project of mine, fully functional at the time, is now defunct due to framework deprecation!
 
