@@ -33,5 +33,5 @@ All graphics were hand-crafted by me!
 
 All songs are anonymized before voting to ensure no bias in terms of the artist's name or brand. I wanted to ensure a fair system for all musicians to have a shot at making it to the top.
 
-![Page after User vote](https://i.imgur.com/XfCR3Y5.png)
+![Page after User vote](https://i.imgur.com/XVd0JRC.png)
 
