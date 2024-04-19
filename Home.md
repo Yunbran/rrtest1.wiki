@@ -18,9 +18,6 @@ Features:
 
 
 Go to the link below to see RadioRise!
-https://youtu.be/51yeg3ecG2s
+[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
 
-
-https://www.youtube.com/watch?v=i0FIHvfk_HY
-https://www.youtube.com/watch?v=N3RSfKDRl7U
