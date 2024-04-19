@@ -23,7 +23,6 @@ Features:
 
 
 Go to the link below to see RadioRise in action! 
-All graphics were hand-crafted by me!
 
 [RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
