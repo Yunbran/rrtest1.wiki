@@ -1,6 +1,6 @@
 # The Ultimate Music Democracy
 
-![](https://i.imgur.com/QP8Zoin.png)
+![](https://i.imgur.com/w70wwLX.png)
 
 
 RadioRise is a MEAN stack web app formerly hosted on Microsoft Azure.
