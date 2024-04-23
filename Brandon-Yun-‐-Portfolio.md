@@ -1,9 +1,9 @@
 Welcome, friend! This is my portfolio page! 
 
 A few things about me:
-* Full-stack with a strong Front-End focus (UI/UX)
+* Full-stack with a strong Front-End focus (UI/UX)!
 * Collegiate award-winning game designer!
-* CryptoCurrency (Bitcoin, Solana) dabbler!
+* CryptoCurrency (Bitcoin, Solana) developer!
 
 
 # RadioRise - The ultimate music Democracy!
