@@ -34,5 +34,61 @@ Go to the link below to see RadioRise in action!
 
 [RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
-Check out [RadioRise](https://github.com/Yunbran/rrtest1/wiki/RadioRise) more in-depth!
+## Anonymous Voting
+
+![Page before User vote](https://i.imgur.com/VZX7U3r.png)
+
+All songs are anonymized before voting to ensure no bias in terms of the artist's name or brand. I wanted to ensure a fair system for all musicians to have a shot at making it to the top.
+
+![Page after User vote](https://i.imgur.com/XVd0JRC.png)
+
+After the Song has been voted upon, it triggers several events:
+
+1. The Username of the song creator appears allowing the user to go to their profile page on click
+2. The Definition and Title of the song appears
+3. The favorite button appears allowing the user to catalog the song into their favorites
+4. The user vote ratio appears
+5. The song on the voting list turns green or red depending on up or downvote.
+
+![](https://i.imgur.com/FGOs0de.png)
+
+When a song is voted on the history queue inserts a new song at the top of the queue and remembers the vote history, coloring it red or green.
+
+![](https://i.imgur.com/y0lxCeH.gif)
+
+A User may access all of his favorite songs, or Upvoted songs from these buttons. They play in sequential order.
+
+
+##Station Tags
+
+![](https://i.imgur.com/spfq74O.png)
+
+Station Tags are one of RadioRise's premier features! Each Station tag has its own mini competition for the cream to rise to the top. Every song tagged with a Station Tag will be a part of a lottery system that influences the amount of airtime.
+
+![](https://i.imgur.com/MrbwXcb.png)
+
+When a station tag is selected, the genre of music the User is enjoying will curate a weighted randomized feed of music to discover and upvote.
+
+## Misc
+
+# Search Bar
+
+![](https://i.imgur.com/ew4gZps.png)
+
+Believe it or not, at the time of creation, attaching icons to search was not a common idea. 
+Songs and User profiles were separated by a visible icon allowing ease of use.
+
+![](https://i.imgur.com/qBvT3SL.png)
+
+The glamour of RadioRise is reducing the total number of clicks to access any aspect of the site for the most seamless experience possible. Any click from search moves the user directly to the content being sought.
+
+# Demonstration
+
+[User Page Demo](https://www.youtube.com/watch?v=i0FIHvfk_HY) (Older Build)
+
+
+[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s) (Newer Build)
+
+https://github.com/Yunbran/rrtest1/
+
 
