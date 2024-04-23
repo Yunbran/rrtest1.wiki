@@ -1,5 +1,3 @@
-# My Portfolio!
-
 Welcome, friend! This is my portfolio page! 
 I am a Full-Stack Engineer with a focus on front-end. 
 
@@ -34,5 +32,5 @@ Go to the link below to see RadioRise in action!
 
 [RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
-Check the sidebar RadioRise link to gain more in-depth information.
+Check the [RadioRise link](https://github.com/Yunbran/rrtest1/wiki/RadioRise) to gain more in-depth information.
 
