@@ -32,5 +32,5 @@ Go to the link below to see RadioRise in action!
 
 [RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
-Check the [RadioRise link](https://github.com/Yunbran/rrtest1/wiki/RadioRise) to gain more in-depth information.
+Check out [RadioRise](https://github.com/Yunbran/rrtest1/wiki/RadioRise) more in-depth!
 
