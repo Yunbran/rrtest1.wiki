@@ -1,3 +1,11 @@
+# My Portfolio!
+
+Welcome, friend! This is my portfolio page! 
+I am a Full-Stack Engineer with a focus on front-end. 
+
+M
+I particularly love UI/UX.
+
 # The Ultimate Music Democracy
 
 ![](https://i.imgur.com/w70wwLX.png)
@@ -26,21 +34,5 @@ Go to the link below to see RadioRise in action!
 
 [RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
+Check the sidebar RadioRise link to gain more in-depth information.
 
-## Anonymous Voting
-
-![Page before User vote](https://i.imgur.com/VZX7U3r.png)
-
-All songs are anonymized before voting to ensure no bias in terms of the artist's name or brand. I wanted to ensure a fair system for all musicians to have a shot at making it to the top.
-
-![Page after User vote](https://i.imgur.com/XVd0JRC.png)
-
-After the Song has been voted upon, it triggers several events:
-
-1. The Username of the song creator appears allowing the user to go to their profile page on click
-2. The Definition and Title of the song appears
-3. The favorite button appears allowing the user to catalog the song into their favorites
-4. The user vote ratio appears
-5. The song on the voting list turns green or red depending on up or downvote.
-
-![](https://i.imgur.com/FGOs0de.png)
