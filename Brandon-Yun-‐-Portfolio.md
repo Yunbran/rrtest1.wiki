@@ -1,8 +1,10 @@
 Welcome, friend! This is my portfolio page! 
-I am a Full-Stack Engineer with a focus on front-end. 
 
-M
-I particularly love UI/UX.
+A few things about me:
+* Full-stack with a strong Front-End focus (UI/UX)
+* Collegiate award-winning game designer!
+* CryptoCurrency (Bitcoin, Solana) dabbler!
+
 
 # The Ultimate Music Democracy
 
