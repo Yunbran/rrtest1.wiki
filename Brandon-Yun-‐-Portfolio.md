@@ -6,7 +6,7 @@ A few things about me:
 * CryptoCurrency (Bitcoin, Solana) dabbler!
 
 
-# The Ultimate Music Democracy
+# RadioRise
 
 ![](https://i.imgur.com/w70wwLX.png)
 
