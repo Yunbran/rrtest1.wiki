@@ -68,8 +68,8 @@ When a station tag is selected, the genre of music the User is enjoying will cur
 
 ![](https://i.imgur.com/ew4gZps.png)
 
-Believe it or not, at the time of creation, attaching icons to search was not a common idea. 
-Songs and User profiles were separated by a visible icon allowing ease of use.
+
+Songs and User profiles were separated by a visible icon allowing ease of use. Information at your fingertips!
 
 ![](https://i.imgur.com/qBvT3SL.png)
 
