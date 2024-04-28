@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/w70wwLX.png)
 
+**[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)**
+
 
 RadioRise is a MEAN stack web app formerly hosted on Microsoft Azure.
 
@@ -24,7 +26,6 @@ Features:
 
 Go to the link below to see RadioRise in action! 
 
-[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)
 
 
 ## Anonymous Voting
