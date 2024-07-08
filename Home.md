@@ -24,7 +24,7 @@ Features:
 * Every vote compensates the user by giving them additional features such as saving their favorites!
 
 
-![](https://imgur.com/a/WKXIqzv)
+![RadioRise Demo](https://imgur.com/a/WKXIqzv)
 
 
 
