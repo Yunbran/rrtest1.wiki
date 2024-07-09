@@ -1,6 +1,6 @@
 # The Ultimate Music Democracy
 
-![](https://i.imgur.com/LWSgvdq.gif)
+![](https://imgur.com/LWSgvdq)
 
 **[RadioRise Demo Video](https://youtu.be/51yeg3ecG2s)**
 
