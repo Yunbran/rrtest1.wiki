@@ -58,8 +58,6 @@ A User may access all of his favorite songs, or Upvoted songs from these buttons
 
 Station Tags are one of RadioRise's premier features! Each Station tag has its own mini competition for the cream to rise to the top. Every song tagged with a Station Tag will be a part of a lottery system that influences the amount of airtime.
 
-![](https://i.imgur.com/MrbwXcb.png)
-
 When a station tag is selected, the genre of music the User is enjoying will curate a weighted randomized feed of music to discover and upvote.
 
 ## Misc
